@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+
+.docs-story {
+    @apply bg-white dark:bg-[#181b1f] dark:text-white;
+}
